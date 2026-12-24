@@ -29,6 +29,10 @@
   .boton{display:inline-flex;align-items:center;gap:10px;background:var(--oro);color:var(--azul2);font-weight:700;font-size:1.1rem;padding:14px 26px;border-radius:999px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .15s}
   .boton:hover{transform:translateY(-2px)}
   .boton svg{width:24px;height:24px}
+  .web{margin-top:14px}
+  .capturas{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .capturas img{width:100%;height:auto;border-radius:14px;box-shadow:0 4px 14px rgba(23,58,99,.18)}
+  @media (max-width:600px){.capturas{grid-template-columns:repeat(2,1fr)}}
   .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
   .chips span{background:rgba(255,255,255,.14);padding:6px 14px;border-radius:999px;font-size:.9rem}
   main{max-width:900px;margin:-36px auto 0;padding:0 20px 40px}
@@ -57,12 +61,28 @@
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1Zm11.6 11.6 2.4 2.4-11.3 6.5 8.9-8.9Zm3.7-3.7 2.6 1.5c.8.5.8 1.6 0 2.1l-2.6 1.5-2.7-2.8 2.7-2.3ZM6.3 1.7l11.3 6.5-2.4 2.4-8.9-8.9Z"/></svg>
     Descargar en Google Play
   </a>
+  <div class="web">
+    <a class="boton" href="https://ricardovs90.github.io/arca/">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.500z"/></svg>
+      Jugar desde la web
+    </a>
+  </div>
   <div class="chips">
     <span>🆓 Gratis</span><span>🚫 Sin anuncios</span><span>📴 Funciona sin internet</span><span>🌎 Español · English · Português</span>
   </div>
 </header>
 
 <main>
+  <section class="tarjeta">
+    <h2>📱 Así se ve</h2>
+    <div class="capturas">
+      <img src="https://play-lh.googleusercontent.com/wHLfK3bcde4x0ErDV-XvKfAolnsH-PsoH56KlW8hrknoiteF6ZMnCQvRrUzO_xFGeFiXrWxcYb3fTJWgYKliUQ=w400" alt="Juego Armar el santuario" width="400" height="711" loading="lazy">
+      <img src="https://play-lh.googleusercontent.com/l1um2uJGCiuOB1XebjN8IeNaLfPtGcdphc1diW0z-VS2lDp9foCug7RlE4BwJpSNFzNcPiyo3mav1xfQiq6sMQ=w400" alt="Juego de los Diez Mandamientos" width="400" height="711" loading="lazy">
+      <img src="https://play-lh.googleusercontent.com/zpXmG-GCGBpmGiz1EhuwsJLdQVEnV3q2Z-inlM3Mq8kilQXKjMMlqUS7oNsL6Z8SagI3-XlpEPTHGBY6C52e=w400" alt="Pantalla principal de la app" width="400" height="711" loading="lazy">
+      <img src="https://play-lh.googleusercontent.com/mQQRDGqtvg1EAxXrptjlfWQfsPD7FQyUKYJLrTCHdbwG7vEOC6aSNqqAJZ2iPHCprCNXgB_l4LywbUFjqj21-3w=w400" alt="Juego de los remedios naturales" width="400" height="711" loading="lazy">
+    </div>
+  </section>
+
   <section class="tarjeta">
     <h2>🎮 Los juegos</h2>
     <div class="juegos">
@@ -73,7 +93,7 @@
       <div class="juego"><b>⛺</b>El Santuario</div>
       <div class="juego"><b>🗿</b>La estatua de Daniel 2</div>
       <div class="juego"><b>💬</b>300 versículos para memorizar</div>
-      <div class="juego"><b>❓</b>Preguntas de nombres</div>
+      <div class="juego"><b>❓</b>Aprendamos sobre nombres</div>
       <div class="juego"><b>🌿</b>Remedios naturales</div>
       <div class="juego"><b>🔤</b>Sopa de letras</div>
     </div>
@@ -83,11 +103,24 @@
     <h2>⭐ Y además</h2>
     <ul class="extras">
       <li>Desafío diario para jugar todos los días</li>
-      <li>Álbum de personajes bíblicos para coleccionar</li>
+      <li>Álbum con 37 personajes bíblicos para coleccionar</li>
+      <li>Voz que lee los textos en voz alta</li>
+      <li>Dificultad para Aventureros, Conquistadores o sin club</li>
+      <li>Sin compras dentro de la app</li>
       <li>Juego en línea opcional</li>
       <li>Guardado en la nube con tu cuenta de Google (opcional)</li>
       <li>Texto bíblico Reina-Valera 1960, King James y Almeida</li>
       <li>Ideal para el hogar, la Escuela Sabática, el club y la iglesia</li>
+    </ul>
+  </section>
+
+  <section class="tarjeta">
+    <h2>👨‍👩‍👧 Para los padres</h2>
+    <ul class="extras">
+      <li>El juego en línea usa un perfil anónimo, con nombre de jugador y avatar prediseñado</li>
+      <li>Sin chat, sin fotos y sin nombres reales</li>
+      <li>La cuenta de Google es opcional y la conecta un adulto</li>
+      <li>El correo nunca se muestra a otros jugadores</li>
     </ul>
   </section>
 
@@ -105,8 +138,8 @@
 </main>
 
 <footer>
-  Hecho con ❤️ por <strong>Rickelisoft</strong> — Ricardo Vera · Paraguay<br>
-  <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a>
+  Hecho con ❤️ por <strong>Rickelisoft</strong> · Lambaré, Paraguay<br>
+  <a href="mailto:rickelisoft@gmail.com">rickelisoft@gmail.com</a> · <a href="https://ricardovs90.github.io/arca-privacidad/">Política de privacidad</a> · <a href="https://rickelisoft.com">rickelisoft.com</a>
 </footer>
 
 </body>
